@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.DS_Store
+
+# Character art and 3D models are other people's work: keep them on your machine only
+originals/
+src/characters/*.png
+src/characters/*.jpg
+src/characters/*.jpeg
+src/characters/*.webp
+src/characters/*.svg
+src/models/*.vrm
+src/models/*.glb
+src/models/*.gltf
+*.mp4
+*.webm

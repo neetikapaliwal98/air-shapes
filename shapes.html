@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Air Shapes - 3D</title>
+    <link rel="stylesheet" href="/src/style.css" />
+    <style>
+      html, body, #welcome { background: #0c0e14; color: #eef1f8; }
+      #welcome button { background: #eef1f8; color: #0c0e14; border-color: #eef1f8; }
+      #welcome button.plain { background: transparent; color: #eef1f8; }
+      #welcome a { color: #9fb4ff; }
+    </style>
+  </head>
+  <body>
+    <canvas id="stage"></canvas>
+    <div id="welcome">
+      <h1>Air Shapes</h1>
+      <p>Hold up fingers to summon a 3D shape.</p>
+      <button id="start">Turn on camera</button>
+      <button id="demo" class="plain">Watch demo (no camera)</button>
+      <p id="status"></p>
+      <p><a href="/flat.html">Flat shapes mode</a></p>
+    </div>
+    <script type="module" src="/src/holo/main.js"></script>
+  </body>
+</html>

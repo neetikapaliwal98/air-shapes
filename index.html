@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Air Shapes - Characters</title>
+    <link rel="stylesheet" href="/src/style.css" />
+    <style>
+      html, body, #welcome { background: #17121f; color: #fff1f8; }
+      #welcome button { background: #ff9ac6; color: #2b1022; border-color: #ff9ac6; }
+      #welcome button.plain { background: transparent; color: #fff1f8; }
+      #welcome a { color: #c9b6ff; margin: 0 8px; }
+    </style>
+  </head>
+  <body>
+    <canvas id="stage"></canvas>
+    <div id="guide" hidden></div>
+    <div id="toolbar" hidden>
+      <button id="record" data-key="r">Record (R)</button>
+      <button data-key="v">9:16 (V)</button>
+      <button data-key="l">Lines (L)</button>
+      <button data-key="h">Hide (H)</button>
+    </div>
+    <div id="count"></div>
+    <div id="welcome">
+      <h1>Character Summon</h1>
+      <p>Make an L with your hand to call a character. Make a fist for the next one.</p>
+      <button id="start">Turn on camera</button>
+      <button id="demo" class="plain">Watch demo (no camera)</button>
+      <p id="status"></p>
+      <p><a href="/shapes.html">3D shapes</a><a href="/flat.html">Flat shapes</a></p>
+    </div>
+    <script type="module" src="/src/anime/main.js"></script>
+  </body>
+</html>

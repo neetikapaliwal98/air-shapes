@@ -1,0 +1,14 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #f4f1ea; font-family: system-ui, "Segoe UI", sans-serif; }
+canvas { display: block; touch-action: none; }
+#toolbar { position: fixed; top: 12px; right: 12px; display: flex; gap: 8px; }
+#toolbar button { padding: 8px 14px; font-size: 14px; background: rgba(0,0,0,0.55); border-color: rgba(255,255,255,0.5); color: #fff; }
+#guide { position: fixed; pointer-events: none; box-shadow: 0 0 0 100vmax rgba(0,0,0,0.55); outline: 1px solid rgba(255,255,255,0.5); }
+#toolbar[hidden], #guide[hidden] { display: none; }
+#count { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; pointer-events: none; font: 700 160px system-ui, sans-serif; color: #fff; text-shadow: 0 4px 24px #000; }
+#welcome { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; background: #f4f1ea; color: #1f2430; }
+#welcome[hidden] { display: none; }
+h1 { margin: 0; font-size: 44px; }
+p { margin: 0; }
+button { font: inherit; font-weight: 600; padding: 12px 26px; border-radius: 999px; border: 2px solid #1f2430; background: #1f2430; color: #fff; cursor: pointer; }
+button.plain { background: transparent; color: #1f2430; }
+#status { min-height: 20px; max-width: 460px; text-align: center; color: #b3261e; }
