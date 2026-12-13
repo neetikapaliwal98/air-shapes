@@ -2,6 +2,8 @@
 
 Turn on your camera and summon shapes in the air with your hands.
 
+✨ **Try it live:** https://neetikapaliwal98.github.io/air-shapes/ (3D shapes; needs a webcam, or use the camera-free demo) · [flat shapes](https://neetikapaliwal98.github.io/air-shapes/flat.html)
+
 ## Run
 Double-click `start.bat`, or in a terminal in this folder:
 

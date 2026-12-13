@@ -8,6 +8,9 @@ import { createShow } from "./show.js";
 import { THEMES, drawAura, drawEntrance, drawNameCard, drawPower } from "./effects.js";
 import { createRecorder, reelFrame } from "./recorder.js";
 
+// The character art is not in the repo, so the public site opens the 3D shapes instead.
+if (!characters.length && import.meta.env.PROD) location.replace("./shapes.html");
+
 const canvas = document.getElementById("stage");
 const ctx = canvas.getContext("2d");
 const welcome = document.getElementById("welcome");
